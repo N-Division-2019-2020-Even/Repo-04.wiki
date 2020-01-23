@@ -31,12 +31,7 @@ What are the existing solution to problem?
 * LEDs (1 x Bright White, 1 x RGB, 8 x Red, 8 x Green, 8 x Yellow and 3 x Blue)
 * Small DC motor (6/9V)
 * Resistors (20 x 220Ω, 5 x 560Ω, 5 x 1KΩ, 5 x 4.7Ω, 10 x 10KΩ, 5 x 1MΩ, 5 x 10MΩ)
+* Wheels
 
-|Sl.no|Question|Answer|ObjectivesFunctionConstrints|
-|-----|------|-----|-----|
-|1|Should the machine be automatic or manula?|The machine should be manual|Objective|
-|2|Machine should be portable or fixed?|The machine should be portable|Objective|
-|3|What should be the maximum weight of machine?|Less the 6 kg|Constrints|
-|4|What should be the size of the machine||Constraint|
-|5|What should be the diameter of wheels|20 cm|
+
 
