@@ -1,3 +1,5 @@
+# Gathering the pertinent information
+# Ball launcher
 # 1.Problem Definition.
 Need statement:Decolthn Hubli is introducing a new gaming arena for novice player.it needs automatic ball launching machine for various ball-games.
 The sources we searched:
