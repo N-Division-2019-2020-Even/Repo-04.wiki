@@ -32,6 +32,7 @@ What are the existing solution to problem?
 * Small DC motor (6/9V)
 * Resistors (20 x 220Ω, 5 x 560Ω, 5 x 1KΩ, 5 x 4.7Ω, 10 x 10KΩ, 5 x 1MΩ, 5 x 10MΩ)
 * Wheels
-
+* Wooden blocks
+* Elastic rubbers
 
 
