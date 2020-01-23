@@ -20,6 +20,17 @@ What are the existing solution to problem?
 ![](https://www.cricketdirect.co.uk/imagecache/878e9f79-9ebe-4743-af0f-a43300cf0f26_350x620.jpg)
 
 ## Components needed
+* Arduino Projects Book
+* Arduino UNO
+* USB cable
+* Breadboard
+* 9V battery 
+* wires (70)
+* wire (50)
+* Phototransistors 
+* LEDs (1 x Bright White, 1 x RGB, 8 x Red, 8 x Green, 8 x Yellow and 3 x Blue)
+* Small DC motor (6/9V)
+* Resistors (20 x 220Ω, 5 x 560Ω, 5 x 1KΩ, 5 x 4.7Ω, 10 x 10KΩ, 5 x 1MΩ, 5 x 10MΩ)
 
 |Sl.no|Question|Answer|ObjectivesFunctionConstrints|
 |-----|------|-----|-----|
