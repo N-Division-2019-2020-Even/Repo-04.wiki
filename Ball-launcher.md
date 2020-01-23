@@ -20,11 +20,9 @@ What are the existing solution to problem?
 ![](https://www.cricketdirect.co.uk/imagecache/878e9f79-9ebe-4743-af0f-a43300cf0f26_350x620.jpg)
 
 ## Components needed
-* Arduino Projects Book
 * Arduino UNO
 * USB cable
 * Breadboard
-* 9V battery 
 * wires (70)
 * wire (50)
 * Phototransistors 
